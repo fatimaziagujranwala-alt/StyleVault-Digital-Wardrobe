@@ -1,0 +1,1 @@
+<header class="topbar"><div><span class="eyebrow">PERSONAL STYLE SPACE</span><h1><?= htmlspecialchars($page_heading ?? 'Welcome back') ?></h1></div><div class="top-user"><span class="avatar"><?= strtoupper(substr($_SESSION['user_name'] ?? 'S',0,1)) ?></span><span><?= htmlspecialchars($_SESSION['user_name'] ?? 'Member') ?></span></div></header>
